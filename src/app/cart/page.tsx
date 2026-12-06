@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Cart(){return <main className="mx-auto max-w-4xl px-5 py-16"><Link href="/services" className="text-sm font-semibold text-teal-700">← Continue shopping</Link><h1 className="mt-6 text-4xl font-bold">Your cart</h1><div className="mt-8 rounded-xl border bg-white p-8"><p className="text-gray-600">Your cart is ready for service selection.</p><Link href="/services" className="mt-5 inline-block rounded-lg bg-black px-5 py-3 font-bold text-white">Browse services</Link></div></main>}
